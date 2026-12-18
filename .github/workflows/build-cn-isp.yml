@@ -1,0 +1,83 @@
+name: sync-cn-isp-xdb
+
+on:
+  schedule:
+    # 每天定时探针检查，上游有更新才拉取重建
+    - cron: '17 20 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'rebuild even if no upstream changed'
+        required: false
+        default: 'false'
+  push:
+    paths:
+      - 'cn_isp_pipeline.py'
+      - 'geoip_pipeline/**'
+      - '.github/workflows/build-cn-isp.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-cn-isp-xdb
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check upstreams (qqwry.ipdb + ip2region probes)
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 cn_isp_pipeline.py check --cache cache --version cn-isp-version.json --event "$EVENT"
+
+      - uses: actions/cache@v4
+        with:
+          path: cache/ip2region
+          key: cn-isp-ip2region-${{ steps.check.outputs.ip2key }}
+
+      - name: Fetch sources
+        if: steps.check.outputs.changed == 'true'
+        run: python3 cn_isp_pipeline.py fetch --cache cache
+
+      - name: Build cn-isp-v4.xdb & cn-isp-v6.xdb
+        if: steps.check.outputs.changed == 'true'
+        run: python3 cn_isp_pipeline.py build --cache cache --out .
+
+      - name: Verify xdb files
+        if: steps.check.outputs.changed == 'true'
+        run: python3 cn_isp_pipeline.py verify --out .
+
+      - name: Commit artifacts
+        if: steps.check.outputs.changed == 'true'
+        env:
+          QBUILD: ${{ steps.check.outputs.qbuild }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add cn-isp-v4.xdb cn-isp-v4.xdb.sha256 cn-isp-v6.xdb cn-isp-v6.xdb.sha256 cn-isp-version.json
+          git diff --cached --quiet || {
+            git commit -m "sync cn-isp xdb (qqwry build $QBUILD)";
+            git push;
+          }
+
+      - name: Publish rolling release "cn-isp-latest"
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          files="cn-isp-v4.xdb cn-isp-v4.xdb.sha256 cn-isp-v6.xdb cn-isp-v6.xdb.sha256 cn-isp-version.json"
+          if gh release view cn-isp-latest >/dev/null 2>&1; then
+            gh release upload cn-isp-latest $files --clobber
+          else
+            gh release create cn-isp-latest $files \
+              --title 'China Province & ISP XDB (rolling)' \
+              --notes "China province|ISP xdb v3 databases (cn-isp-v4.xdb & cn-isp-v6.xdb; qqwry.ipdb primary + ip2region fallback, standard UTF-8 province|isp entries including ISPs, cloud providers and BGP; overseas/incomplete records excluded)."
+          fi
