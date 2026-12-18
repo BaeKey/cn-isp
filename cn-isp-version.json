@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-18T02:08:47Z",
+  "generated_utc": "2026-12-18T02:15:10Z",
   "format": "ip2region xdb v3 (Structure30, UTF-8 province|isp)",
   "files": {
     "ipv4": {
       "file": "cn-isp-v4.xdb",
       "size": 896120,
-      "sha256": "5d349160cf4e657eae9a397f705059629bc54eb3a0389ecb24f5dd8929481fd2",
+      "sha256": "26c7515020f0938b326ac028b11a4df50db780c7586c0de077a998f9d39b3fca",
       "segments": 22513,
       "unique_entries": 1893
     },
     "ipv6": {
       "file": "cn-isp-v6.xdb",
       "size": 689209,
-      "sha256": "c12df6177454bf2dda56618098926c286043029270144241a9fa8b73fdabe7a1",
+      "sha256": "c01b25a582a2c00179b86e18fe5870e22359529479ef7ea7a01a2667f85e105a",
       "segments": 3770,
       "unique_entries": 909
     }
