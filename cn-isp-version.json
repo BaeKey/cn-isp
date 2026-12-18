@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-18T02:15:10Z",
+  "generated_utc": "2026-12-18T23:40:40Z",
   "format": "ip2region xdb v3 (Structure30, UTF-8 province|isp)",
   "files": {
     "ipv4": {
       "file": "cn-isp-v4.xdb",
-      "size": 896120,
-      "sha256": "26c7515020f0938b326ac028b11a4df50db780c7586c0de077a998f9d39b3fca",
-      "segments": 22513,
-      "unique_entries": 1893
+      "size": 896115,
+      "sha256": "1f985127b229ef8b6bbc91bf1afc66bac9280f1fbcca28bfb5b40d7a7f51b542",
+      "segments": 22514,
+      "unique_entries": 1892
     },
     "ipv6": {
       "file": "cn-isp-v6.xdb",
       "size": 689209,
-      "sha256": "c01b25a582a2c00179b86e18fe5870e22359529479ef7ea7a01a2667f85e105a",
+      "sha256": "86e6eda631d04b2ed7696ca8a1e1cfad0c10a5f5c76a79bb56c69c5108fc7470",
       "segments": 3770,
       "unique_entries": 909
     }
@@ -21,8 +21,8 @@
   "sources": {
     "qqwry.ipdb": {
       "repo": "https://github.com/nmgliangwei/qqwry.ipdb",
-      "build": 1796833807,
-      "build_utc": "2026-12-09T16:30:07Z"
+      "build": 1797586165,
+      "build_utc": "2026-12-18T09:29:25Z"
     },
     "ip2region": {
       "repo": "https://github.com/lionsoul2014/ip2region",
@@ -31,10 +31,10 @@
     }
   },
   "summary": {
-    "entries": 2587,
-    "v4_ranges": 19333,
+    "entries": 2586,
+    "v4_ranges": 19335,
     "v6_ranges": 3770,
-    "primary_ranges": 795950,
+    "primary_ranges": 795951,
     "secondary_filled_ranges": 10775
   },
   "entry_counts": {
@@ -3607,7 +3607,7 @@
       "v6": 1
     },
     "北京|新国信通信有限公司": {
-      "v4": 33,
+      "v4": 34,
       "v6": 0
     },
     "北京|新浪": {
@@ -5899,7 +5899,7 @@
       "v6": 0
     },
     "山东|联通": {
-      "v4": 182,
+      "v4": 181,
       "v6": 0
     },
     "山东|联通云": {
@@ -6586,10 +6586,6 @@
       "v4": 5,
       "v6": 1
     },
-    "广东|天朗明居": {
-      "v4": 1,
-      "v6": 0
-    },
     "广东|天量子互联网": {
       "v4": 0,
       "v6": 1
@@ -6883,7 +6879,7 @@
       "v6": 0
     },
     "广东|珠江宽频": {
-      "v4": 47,
+      "v4": 45,
       "v6": 0
     },
     "广东|电信": {
@@ -7695,7 +7691,7 @@
       "v6": 0
     },
     "江苏|联通": {
-      "v4": 184,
+      "v4": 185,
       "v6": 0
     },
     "江苏|联通云": {
@@ -8191,7 +8187,7 @@
       "v6": 2
     },
     "河南|联通": {
-      "v4": 138,
+      "v4": 139,
       "v6": 0
     },
     "河南|联通云": {
@@ -9551,7 +9547,7 @@
       "v6": 2
     },
     "贵州|联通": {
-      "v4": 55,
+      "v4": 56,
       "v6": 0
     },
     "贵州|贵州白山云科技股份有限公司": {
@@ -10027,7 +10023,7 @@
       "v6": 1
     },
     "重庆|联通": {
-      "v4": 80,
+      "v4": 82,
       "v6": 0
     },
     "重庆|腾讯云": {
