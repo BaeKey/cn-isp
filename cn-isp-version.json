@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-18T23:40:40Z",
+  "generated_utc": "2026-12-23T00:27:48Z",
   "format": "ip2region xdb v3 (Structure30, UTF-8 province|isp)",
   "files": {
     "ipv4": {
       "file": "cn-isp-v4.xdb",
       "size": 896115,
-      "sha256": "1f985127b229ef8b6bbc91bf1afc66bac9280f1fbcca28bfb5b40d7a7f51b542",
+      "sha256": "c86727bc0e41a9a9a30eb510a38375376f8db31a4347d5220a5481a185fe6e27",
       "segments": 22514,
       "unique_entries": 1892
     },
     "ipv6": {
       "file": "cn-isp-v6.xdb",
       "size": 689209,
-      "sha256": "86e6eda631d04b2ed7696ca8a1e1cfad0c10a5f5c76a79bb56c69c5108fc7470",
+      "sha256": "a134f57bd1d1a653eb7abd8556e58602a120ba14bcded5212058cc44d998d5fd",
       "segments": 3770,
       "unique_entries": 909
     }
@@ -27,7 +27,7 @@
     "ip2region": {
       "repo": "https://github.com/lionsoul2014/ip2region",
       "enabled": true,
-      "cache_key": "78fd0b9866e764fc8800c17cd7ca54e9"
+      "cache_key": "ab3f3171febd9e618800c17cd7ca54e9"
     }
   },
   "summary": {
