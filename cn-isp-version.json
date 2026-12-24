@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-23T00:27:48Z",
+  "generated_utc": "2026-12-24T00:17:27Z",
   "format": "ip2region xdb v3 (Structure30, UTF-8 province|isp)",
   "files": {
     "ipv4": {
       "file": "cn-isp-v4.xdb",
       "size": 896115,
-      "sha256": "c86727bc0e41a9a9a30eb510a38375376f8db31a4347d5220a5481a185fe6e27",
+      "sha256": "273ae0e019f65a5b1394ee24a14c9512675f6f7eccc99f049abb574371f635aa",
       "segments": 22514,
       "unique_entries": 1892
     },
     "ipv6": {
       "file": "cn-isp-v6.xdb",
-      "size": 689209,
-      "sha256": "a134f57bd1d1a653eb7abd8556e58602a120ba14bcded5212058cc44d998d5fd",
-      "segments": 3770,
+      "size": 689247,
+      "sha256": "dd447b860220937835e636185c14caa7ad7d997ef417059f630a9c6b9045a67c",
+      "segments": 3771,
       "unique_entries": 909
     }
   },
@@ -21,8 +21,8 @@
   "sources": {
     "qqwry.ipdb": {
       "repo": "https://github.com/nmgliangwei/qqwry.ipdb",
-      "build": 1797586165,
-      "build_utc": "2026-12-18T09:29:25Z"
+      "build": 1798019597,
+      "build_utc": "2026-12-23T09:53:17Z"
     },
     "ip2region": {
       "repo": "https://github.com/lionsoul2014/ip2region",
@@ -33,8 +33,8 @@
   "summary": {
     "entries": 2586,
     "v4_ranges": 19335,
-    "v6_ranges": 3770,
-    "primary_ranges": 795951,
+    "v6_ranges": 3771,
+    "primary_ranges": 795955,
     "secondary_filled_ranges": 10775
   },
   "entry_counts": {
@@ -8292,7 +8292,7 @@
     },
     "浙江|MoeDove": {
       "v4": 1,
-      "v6": 5
+      "v6": 6
     },
     "浙江|MxxCloud LLC": {
       "v4": 0,
