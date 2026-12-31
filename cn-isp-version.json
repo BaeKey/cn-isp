@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-24T00:17:27Z",
+  "generated_utc": "2026-12-31T01:01:32Z",
   "format": "ip2region xdb v3 (Structure30, UTF-8 province|isp)",
   "files": {
     "ipv4": {
       "file": "cn-isp-v4.xdb",
-      "size": 896115,
-      "sha256": "273ae0e019f65a5b1394ee24a14c9512675f6f7eccc99f049abb574371f635aa",
-      "segments": 22514,
-      "unique_entries": 1892
+      "size": 896185,
+      "sha256": "168b5228f6f54eb0af0ce5b5904468f4e4d98c51e9358ea01cc883b57b571db7",
+      "segments": 22518,
+      "unique_entries": 1893
     },
     "ipv6": {
       "file": "cn-isp-v6.xdb",
-      "size": 689247,
-      "sha256": "dd447b860220937835e636185c14caa7ad7d997ef417059f630a9c6b9045a67c",
-      "segments": 3771,
+      "size": 689741,
+      "sha256": "eb81edf02b05ae3f61945b5c4df736a2086598da708c190f8486c10c9b60650b",
+      "segments": 3784,
       "unique_entries": 909
     }
   },
@@ -21,8 +21,8 @@
   "sources": {
     "qqwry.ipdb": {
       "repo": "https://github.com/nmgliangwei/qqwry.ipdb",
-      "build": 1798019597,
-      "build_utc": "2026-12-23T09:53:17Z"
+      "build": 1798627225,
+      "build_utc": "2026-12-30T10:40:25Z"
     },
     "ip2region": {
       "repo": "https://github.com/lionsoul2014/ip2region",
@@ -32,9 +32,9 @@
   },
   "summary": {
     "entries": 2586,
-    "v4_ranges": 19335,
-    "v6_ranges": 3771,
-    "primary_ranges": 795955,
+    "v4_ranges": 19339,
+    "v6_ranges": 3784,
+    "primary_ranges": 796020,
     "secondary_filled_ranges": 10775
   },
   "entry_counts": {
@@ -179,8 +179,8 @@
       "v6": 0
     },
     "上海|Microsoft": {
-      "v4": 72,
-      "v6": 32
+      "v4": 73,
+      "v6": 36
     },
     "上海|MoeDove": {
       "v4": 1,
@@ -4047,7 +4047,7 @@
       "v6": 1
     },
     "北京|联通": {
-      "v4": 825,
+      "v4": 826,
       "v6": 12
     },
     "北京|联通云": {
@@ -6675,7 +6675,7 @@
       "v6": 1
     },
     "广东|广州恒汇网络通信有限公司": {
-      "v4": 19,
+      "v4": 20,
       "v6": 0
     },
     "广东|广州歌华网络科技发展有限公司": {
@@ -7332,7 +7332,7 @@
     },
     "江苏|Microsoft": {
       "v4": 36,
-      "v6": 22
+      "v6": 26
     },
     "江苏|MoeDove": {
       "v4": 0,
@@ -7900,7 +7900,7 @@
     },
     "河北|Microsoft": {
       "v4": 45,
-      "v6": 24
+      "v6": 28
     },
     "河北|MoeDove": {
       "v4": 0,
@@ -8755,8 +8755,8 @@
       "v6": 4
     },
     "湖北|MoeDove": {
-      "v4": 0,
-      "v6": 2
+      "v4": 1,
+      "v6": 3
     },
     "湖北|Starlink": {
       "v4": 0,
